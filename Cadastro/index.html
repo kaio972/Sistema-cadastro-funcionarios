@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h2>Cadastro de Clientes</h2>
+        </div>
+
+        <form class="form">
+
+            <div class="row">
+                <div class="field">
+                    <label>Código do usuário</label>
+                    <input type="text" id="codigo" placeholder="1234 ou 2010">
+                </div>
+
+                <div class="field">
+                    <label>Nome</label>
+                    <input type="text" id="nome">
+                </div>
+
+                <div class="field">
+                    <label>Idade</label>
+                    <input type="number" id="idade" min="18" max="60" placeholder="18 a 60">
+                </div>
+
+                <div class="field">
+                    <label>Cargo</label>
+                    <select id="cargo">
+                        <option value="">Selecione</option>
+                        <option value="funcionario">Funcionário</option>
+                        <option value="admin">Administrador</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label>Telefone</label>
+                    <input type="text" id="telefone" placeholder="Somente números">
+                </div>
+
+                <div class="field full">
+                    <label>E-mail</label>
+                    <input type="email" id="email" placeholder="email@email.com">
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button type="button" class="btn salvar">💾 Salvar</button>
+                <button type="button" class="btn cancelar">❌ Cancelar</button>
+            </div>
+
+        </form>
+
+        <!-- Barra verde -->
+        <div class="progress">
+            Usuário cadastrado com sucesso
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
